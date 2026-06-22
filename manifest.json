@@ -1,0 +1,13 @@
+{
+  "name": "DayPlayer Producer",
+  "short_name": "DayPlayer",
+  "description": "Film production budget tracker — investments, spending, and receipts",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0e1117",
+  "theme_color": "#0e1117",
+  "icons": [
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
